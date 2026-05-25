@@ -19,15 +19,21 @@ CS677_Project/
 └── actual_results.png
 ```
 
-## Local data (not in Git)
+## Files too large for GitHub
 
-Download or copy these SEG-Y files into `data/` before training:
+These files are **not** in this repository (GitHub’s limit is 100 MB per file). Download the seismic volumes from Google Drive and place them in `data/`:
 
-- `issap20_Pp.sgy`
-- `issap20_AI.sgy`
-- `issap20_Fault.sgy`
+| File | Approx. size | Location after download |
+|------|-------------|-------------------------|
+| `issap20_Pp.sgy` | ~184 MB | `data/` |
+| `issap20_AI.sgy` | ~184 MB | `data/` |
+| `issap20_Fault.sgy` | ~184 MB | `data/` |
 
-After training, the notebook saves `models/unet_fault.pth` locally.
+**Download:** [Equinor Synthetic model (Google Drive)](https://drive.google.com/drive/folders/1jJhpmoAsMmA-kB1dL1lGDW_aRSTbkprV?usp=drive_link)
+
+That folder also includes `example_load_seismic_segyio.ipynb` and `FORCE_model_Info.pptx` (dataset documentation).
+
+The trained checkpoint `models/unet_fault.pth` (~132 MB) is also excluded from Git. Run the notebook to generate it locally, or copy your own checkpoint into `models/` after training.
 
 ## Quick start
 
