@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Seismic volumes — keep locally (~184 MB each; exceeds GitHub file limit)
+data/*.sgy
+
+# Trained weights — regenerate via notebook or keep locally (~132 MB)
+models/*.pth
+
+# Archived duplicate notebook
+old models/
